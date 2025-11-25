@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&display=swap');
+
+/*
+.lilita-one-regular {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+  */
+
+@import url('https://fonts.googleapis.com/css2?family=Knewave&display=swap');
+
+/*
+.knewave-regular {
+  font-family: "Knewave", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+  */
+
+
+h1, h2{
+    font-family: "Imperial Script", cursive;
+}  
+
+h1{
+    font-size: 2cm;
+}
+
+h2{
+  color: #58007a;  
+}
+img{
+    max-width: 100%;
+}
+
+
+
+#wrapper{
+    width: 1280px;
+    margin: 0 auto;
+}
+
+#header{
+    width: 1260px;
+    height: 230px;
+    position: relative;
+    float: center;
+    background: url("../images/portada.png");
+    color: #ffffff;
+    padding: 10px;
+    text-align: center;
+}
+
+#main_menu{
+    width: 1260px;
+    margin-top: -30px;
+    display: grid;
+    justify-content: center;
+    -o-justify-content: center;
+    -webkit-justify-content: center;
+    -moz-justify-content:center;
+}
+
+#main_menu ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#main_menu li{
+    float: left;
+    font-family: "Lilita One", sans-serif;
+}
+
+#main_menu li a{
+    display: block;
+    text-align: center;
+    padding: 14px 20px;
+    background: #cccccc;
+    text-decoration: none;
+    color: #58007a;
+    margin: 0 60px;
+    border-radius: 25px;
+}
+
+#main_menu li a:hover
+
+#body{
+    width: 1240px;
+    position: relative;
+    float: center;
+    padding: 20px;
+    
+}
+
+p{
+   width: 700px;
+}
+
+#footer{
+    width: 1260px;
+    height: 80px;
+    position: relative;
+    float: left;
+    background: #000000;
+    color: #ffffff;
+    padding: 10px;
+}
